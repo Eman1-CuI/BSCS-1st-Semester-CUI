@@ -8,7 +8,7 @@ Author - <i>Eman Nadeem (CUI)</i>
 Contact:  LinkedIn: Eman Nadeem | GitHub: https://github.com/Eman1-CuI/BSCS-1st-Semester-CUI
 Education: Al Mussarat Educational Complex(Matric 1133/1200) | KIPS College Okara(FSC (pre engineering) 1101/1200)
 <br>
-Goal: MS/PhD from Abroad | Learning: Java, HTML/CSS
+Goal: MS/PhD from Abroad | Learning: Java, HTML/CSS, Python
 <HR>
 
 ## Projects
