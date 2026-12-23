@@ -159,10 +159,9 @@ Enter the number like 4224, 151, 12321
 
 
 ### Patient Appointment System (Java)
+A **Programming Fundamentals (PF) Lab Project** developed in Java as part of university coursework. This console-based system helps manage patient records, doctor appointments, and medical service billing.
 <br>
-A Programming Fundamentals (PF) Lab Project developed in Java as part of university coursework. This console-based system helps manage patient records, doctor appointments, and medical service billing.
-<br>
-Key Features- Add and manage patient records.
+**Key Features**- Add and manage patient records.
 - View all registered patients.
 - Book appointments with doctors.
 - View scheduled appointments.
@@ -172,7 +171,7 @@ Key Features- Add and manage patient records.
 - Assign Patient IDs.
 - Menu-driven console interface.
 <br>
-Technologies Used
+**Technologies Used**
 - Java
 - Scanner Class
 - Arrays
@@ -181,12 +180,12 @@ Technologies Used
 - Conditional Statements
 - Switch Cases
 <br>
-Project Type
+**Project Type**
 University Lab Project – Programming Fundamentals (PF)
 <br>
-File:PatientAppointmentSystem.java
+**File**:PatientAppointmentSystem.java
 <hr>
-🛠️ Language
+## 🛠️ Language
 Java - Learning fundamentals | HTML/CSS - Beginner
 
 ## 📈 Status
