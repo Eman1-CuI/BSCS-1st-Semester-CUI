@@ -158,12 +158,11 @@ Enter the number like 4224, 151, 12321
 **File:** 'perfectNumber.java'
 
 
-# Patient Appointment System (Java)
+### Patient Appointment System (Java)
 <br>
 A **Programming Fundamentals (PF) Lab Project** developed in Java as part of university coursework. This console-based system helps manage patient records, doctor appointments, and medical service billing.
 <br>
-### Key Features
-- Add and manage patient records.
+**Key Features- Add and manage patient records.
 - View all registered patients.
 - Book appointments with doctors.
 - View scheduled appointments.
@@ -173,7 +172,7 @@ A **Programming Fundamentals (PF) Lab Project** developed in Java as part of uni
 - Assign Patient IDs.
 - Menu-driven console interface.
 <br>
-### Technologies Used
+**Technologies Used**
 - Java
 - Scanner Class
 - Arrays
@@ -182,7 +181,7 @@ A **Programming Fundamentals (PF) Lab Project** developed in Java as part of uni
 - Conditional Statements
 - Switch Cases
 <br>
-### Project Type
+**Project Type**
 University Lab Project – Programming Fundamentals (PF)
 <br>
 **File:**PatientAppointmentSystem.java
