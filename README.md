@@ -157,6 +157,36 @@ Enter the number like 4224, 151, 12321
 ### 26. To find the perfect number.
 **File:** 'perfectNumber.java'
 
+
+# Patient Appointment System (Java)
+<br>
+A **Programming Fundamentals (PF) Lab Project** developed in Java as part of university coursework. This console-based system helps manage patient records, doctor appointments, and medical service billing.
+<br>
+### Key Features
+- Add and manage patient records.
+- View all registered patients.
+- Book appointments with doctors.
+- View scheduled appointments.
+- Calculate medical service bills.
+- Cancel appointments.
+- Search patients by name.
+- Assign Patient IDs.
+- Menu-driven console interface.
+<br>
+### Technologies Used
+- Java
+- Scanner Class
+- Arrays
+- Methods
+- Loops
+- Conditional Statements
+- Switch Cases
+<br>
+### Project Type
+University Lab Project – Programming Fundamentals (PF)
+<br>
+**File:**PatientAppointmentSystem.java
+<hr>
 ## 🛠️ Language
 Java - Learning fundamentals | HTML/CSS - Beginner
 
